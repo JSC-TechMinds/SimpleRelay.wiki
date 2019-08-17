@@ -1,4 +1,3 @@
-# Usage
 `SimpleRelay` provides high-level abstraction over relay control.
 
 Following functions are available:
