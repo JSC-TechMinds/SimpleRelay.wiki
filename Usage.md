@@ -7,11 +7,12 @@ Following functions are available:
 - `isRelayOn()` which will tell, if a relay is currently on.
 
 ## Initialization
-Relay object is initialized with following command:
+Relay object is initialized with a following command:
 ```cpp
 SimpleRelay relay = SimpleRelay(OUTPUT_PIN);
 ```
 Where `OUTPUT_PIN` represents a GPIO which, which will control the relay.
+
 Optionally, you can also pass a boolean value `isInverted` to specify relay characteristic. By default this value is set to `false`.
 
 ### Non-inverted vs. inverted relay
